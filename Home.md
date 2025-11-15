@@ -1,5 +1,5 @@
 Welcome to the The-Pizza-Slice---Creative-Repository wiki!
 
-Here is a simple footnote[^1]. With some additional text after it.
+Here is a simple footnote[^1] With some additional text after it.
 
 [^1]: My reference.
